@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbitrix</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>Orbitrix</h1>
+      <p>Matrix-driven 3D orbit field renderer with controllable rotations, perspective, and wave deformation.</p>
+
+      <label>
+        Point Density
+        <input id="density" type="range" min="14" max="80" value="36" />
+        <span id="densityValue" class="value"></span>
+      </label>
+
+      <label>
+        Rotation X
+        <input id="rotX" type="range" min="0" max="100" value="42" />
+        <span id="rotXValue" class="value"></span>
+      </label>
+
+      <label>
+        Rotation Y
+        <input id="rotY" type="range" min="0" max="100" value="58" />
+        <span id="rotYValue" class="value"></span>
+      </label>
+
+      <label>
+        Rotation Z
+        <input id="rotZ" type="range" min="0" max="100" value="25" />
+        <span id="rotZValue" class="value"></span>
+      </label>
+
+      <label>
+        Perspective Depth
+        <input id="depth" type="range" min="120" max="1200" value="520" />
+        <span id="depthValue" class="value"></span>
+      </label>
+
+      <div class="actions">
+        <button id="pause">Pause</button>
+        <button id="pulse">Pulse Warp</button>
+        <button id="reset">Reset Scene</button>
+      </div>
+
+      <article id="metrics" class="card"></article>
+    </section>
+
+    <section class="workspace">
+      <canvas id="scene"></canvas>
+      <canvas id="bands"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
